@@ -1,0 +1,214 @@
+{
+  "heading": "SE6_Decimal Word Problems",
+  "topics": [
+    {
+      "heading": "Decimal Word Problems",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "If the temperature was 7.056°C at midnight and dropped by 1.067°C by noon, what was the temperature at noon?"
+    ],
+    "options": [
+      { "text": "6.986°C" },
+      { "text": "5.99°C" },
+      { "text": "6.0°C" },
+      { "text": "5.989°C" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A clinic uses 0.75 liters of sanitizer each day. If they have 15 liters, how many days will it last?"
+    ],
+    "options": [
+      { "text": "18 days" },
+      { "text": "20 days" },
+      { "text": "25 days" },
+      { "text": "30 days" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A printer uses 0.0008 liters of ink per page for high-quality prints. How much ink is used to print a 50-page report?"
+    ],
+    "options": [
+      { "text": "0.04 liters" },
+      { "text": "0.3 liters" },
+      { "text": "0.5 liters" },
+      { "text": "0.45 liters" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "A baker has 2.5 kilograms of flour and uses 0.25 kilograms per batch of bread. How many batches can he make?"
+    ],
+    "options": [
+      { "text": "8 batches" },
+      { "text": "10 batches" },
+      { "text": "12 batches" },
+      { "text": "15 batches" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A bottle of juice contains 2 liters. If a serving is 0.4 liters, how many servings are in the bottle?"
+    ],
+    "options": [
+      { "text": "6 servings" },
+      { "text": "6.06 servings" },
+      { "text": "5 servings" },
+      { "text": "6.1 servings" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A carpenter cuts a piece of wood that measures 4.20 meters into sections that are 0.30 meters long. How many sections can he cut?"
+    ],
+    "options": [
+      { "text": "12.64" },
+      { "text": "14" },
+      { "text": "13.1" },
+      { "text": "18" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Maria is tracking her lunch calories. She can’t exceed 700 calories. For lunch, she ate:<br>",
+      "<b>Pasta:</b> 150 grams at 3.1 calories per gram,",
+      "<b>Chicken:</b> 60 grams at 2.5 calories per gram,",
+      "<b>Cucumber:</b> 100 grams at 0.16 calories per gram<br>",
+      "Did she stay under the limit?"
+    ],
+    "options": [
+      { "text": "Yes, she ate 631.0 calories" },
+      { "text": "No, she ate 712.0 calories" },
+      { "text": "No, she ate 705.5 calories" },
+      { "text": "Yes, she ate 660.0 calories" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Add the number with the highest hundredth value with the number with highest tenth value among: 2.74, 3.61, 1.92"
+    ],
+    "options": [
+      { "text": "1.63" },
+      { "text": "1.74" },
+      { "text": "1.96" },
+      { "text": "4.66" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "A bottle has 1.5 liters of water. Each small glass holds 0.125 liters. How many full glasses can be poured?"
+    ],
+    "options": [
+      { "text": "10" },
+      { "text": "11" },
+      { "text": "12" },
+      { "text": "9" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Follow the steps to determine the final number:<br>",
+      "Start with: 63.8<br>",
+      "<b>Step 1:</b> Subtract 3 tenths,",
+      "<b>Step 2:</b> Add 5 hundredths,",
+      "<b>Step 3:</b> Subtract 1 ten<br>What number do you get?"
+    ],
+    "options": [
+      { "text": "53.55" },
+      { "text": "52.55" },
+      { "text": "63.55" },
+      { "text": "54.55" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A school library received 180 boxes of books. Each box has 30 books, and each book weighs 0.45 kg.<br> What is the total weight of all the books?"
+    ],
+    "options": [
+      { "text": "2430 kg" },
+      { "text": "2300 kg" },
+      { "text": "2500 kg" },
+      { "text": "2450 kg" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A tank initially contains 50 liters of milk.<br> If 12.5 liters are removed and then 4.5 liters are added, how much milk is in the tank now?"
+    ],
+    "options": [
+      { "text": "41.0 liters" },
+      { "text": "42.5 liters" },
+      { "text": "42.0 liters" },
+      { "text": "44.0 liters" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "What is the sum of the smallest and largest numbers among 0.602, 0.260, 0.026, and 0.206?"
+    ],
+    "options": [
+      { "text": "0.608" },
+      { "text": "0.258" },
+      { "text": "0.628" },
+      { "text": "0.862" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "David is tracking his calorie intake. For lunch he eats:<br>Rice: 200 g at 1.1 calories per gram, Chicken: 150 g at 2.0 calories per gram, Orange: 100 g at 0.6 calories per gram <br>If his lunch limit is 500 calories, did he stay under the limit?"
+    ],
+    "options": [
+      { "text": "Yes, he ate 435 calories" },
+      { "text": "Yes, he ate 480 calories" },
+      { "text": "No, he ate 615 calories" },
+      { "text": "No, he ate 580 calories" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Subtract the number with the largest hundredth value from the number with the largest tenth value among 0.427, 0.742, 0.274."
+    ],
+    "options": [
+      { "text": "0.470" },
+      { "text": "0.468" },
+      { "text": "0.452" },
+      { "text": "0.500" }
+    ],
+    "answer": 1
+  }
+]
+
+    }
+  ]
+}
